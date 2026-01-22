@@ -1,0 +1,111 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  width: 380px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+form {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+input, select {
+  padding: 6px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  background: #4caf50;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #388e3c;
+}
+
+.filters {
+  margin: 10px 0;
+  text-align: center;
+}
+
+.filters button {
+  background: #2196f3;
+  margin: 2px;
+}
+
+.filters button.active {
+  background: #0d47a1;
+}
+
+li {
+  background: #f3f3f3;
+  margin: 6px 0;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.task-info small {
+  font-size: 12px;
+}
+
+/* Priority Colors */
+.priority-High { color: #e53935; font-weight: bold; }
+.priority-Medium { color: #fb8c00; font-weight: bold; }
+.priority-Low { color: #43a047; font-weight: bold; }
+
+/* Stats */
+.stats {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* Dark Mode */
+.dark {
+  background: linear-gradient(135deg, #232526, #414345);
+  color: white;
+}
+
+.dark .container {
+  background: #2c2c2c;
+}
+
+.dark button {
+  background: #ff9800;
+}
+
+.dark button:hover {
+  background: #e65100;
+}
